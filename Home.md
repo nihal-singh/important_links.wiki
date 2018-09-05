@@ -12,7 +12,10 @@
 * https://www.studytonight.com/data-structures
 
 ## Open Source
-* How to contribute - [Start here ](https://github.com/freeCodeCamp/how-to-contribute-to-open-source)
+* How to contribute - [Start here ](https://github.com/freeCodeCamp/how-to-contribute-to-open-source)  or [Here](https://www.hackerearth.com/getstarted-opensource/)
+* You can begin your journey of contribution  on :
+
+    [**Mercury**](https://openhatch.org/ "openhatch.org") or [**Venus**](https://www.whatcanidoformozilla.org "whatcanidoformozilla.org") or [**Earth**](https://www.joshmatthews.net/bugsahoy "Bugs Ahoy!")
 
 ## Online Courses
 * https://online.stanford.edu/courses 
