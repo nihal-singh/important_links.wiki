@@ -23,3 +23,6 @@
 
 ## Online Courses
 * https://online.stanford.edu/courses 
+
+## Data Science and Machine Learning
+* [Quora Answer](https://www.quora.com/What-are-good-ways-to-get-started-with-data-science-for-a-complete-novice)
